@@ -88,6 +88,18 @@ Use the full path (`which fm-mcp` prints it). fm-mcp helps most with files on yo
 }
 ```
 
+**Zed** (tried with 1.31.0, 2026-12-05, by [@Chirag-Mokashi](https://github.com/Chirag-Mokashi)). Zed calls MCP servers `context_servers`. Add this to `context_servers` in `~/.config/zed/settings.json`, or through Settings › AI › MCP Servers:
+
+```json
+"fm-mcp": {
+  "command": "/opt/homebrew/bin/fm-mcp",
+  "args": [],
+  "env": {}
+}
+```
+
+The four tools appear under `fm-mcp` in the agent's profile settings (Configure MCP Tools). By default Zed asks before each tool call.
+
 ## Tools
 
 | Tool | What it does | How much it takes |
